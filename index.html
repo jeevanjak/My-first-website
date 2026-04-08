@@ -1,21 +1,16 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>My Lead Form</title>
-</head>
-<body>
+<form onsubmit="showMessage(event)">
+    <label>Name:</label><br>
+    <input type="text" placeholder="Enter your name"><br><br>
 
-    <h1>Contact Form 📋</h1>
+    <label>Email:</label><br>
+    <input type="email" placeholder="Enter your email"><br><br>
 
-    <form>
-        <label>Name:</label><br>
-        <input type="text" placeholder="Enter your name"><br><br>
+    <button type="submit">Submit</button>
+</form>
 
-        <label>Email:</label><br>
-        <input type="email" placeholder="Enter your email"><br><br>
-
-        <button type="submit">Submit</button>
-    </form>
-
-</body>
-</html>
+<script>
+function showMessage(event) {
+    event.preventDefault(); // page reload stop
+    alert("Form submitted ra 🔥");
+}
+</script>
